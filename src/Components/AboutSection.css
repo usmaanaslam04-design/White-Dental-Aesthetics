@@ -1,0 +1,283 @@
+.about-section {
+  min-height: 650px;
+  margin-top: 25px;
+  padding: 60px 5%;
+
+  background: linear-gradient(
+    180deg,
+    #F8FCFF 0%,
+    #EEF7FF 45%,
+    #DCEFFF 100%
+  );
+
+  border-radius: 20px;
+
+  position: relative;
+  overflow: hidden;
+}
+
+.about-section::after {
+  content: "";
+  position: absolute;
+  top: 50px;
+  bottom: 50px;
+  right: 0;
+  width: 70%;
+  background: #B8D9F5;
+  border-radius: 24px;
+}
+
+/* LEFT IMAGE */
+
+.about-image-wrapper {
+  position: absolute;
+  left: 60px;
+  bottom: 0;
+  z-index: 3;
+}
+
+.about-image {
+  width: 420px;
+  height: auto;
+  display: block;
+}
+
+/* TEXT CONTENT */
+
+.about-content {
+  position: relative;
+  z-index: 3;
+  margin-left: 32%;
+  margin-right: 18%;
+  margin-top: 30px;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.8;
+  color: #184B73;
+}
+
+.about-content p {
+  margin-bottom: 18px;
+}
+
+.about-content p:last-child {
+  margin-bottom: 0;
+}
+
+.about-signature {
+  margin-top: 30px;
+  margin-bottom: 0 !important;
+  margin-left: 350px;
+
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  font-style: italic;
+  font-weight: 900;
+
+  color: #184B73;
+}
+
+/* RIGHT TOOTH */
+
+.about-tooth-wrapper {
+  position: absolute;
+  right: 0;
+  bottom: 40px;
+  z-index: 4;
+ 
+}
+
+.about-tooth {
+  width: 350px;
+  height: auto;
+  display: block;
+  margin-right: -5px;
+}
+
+/* Laptop - 1280px and below */
+@media (max-width: 1280px) {
+  .about-section::after {
+    width: 68%;
+  }
+
+  .about-image {
+    width: 340px;
+    margin-bottom: 60px;
+  }
+
+  .about-content {
+    margin-left: 34%;
+    margin-right: 16%;
+    font-size: 18px;
+    margin-top: 60px;
+  }
+
+  .about-signature {
+    font-size: 21px;
+    margin-left: 260px;
+  }
+
+  .about-tooth {
+    width: 260px;
+  }
+}
+
+/* Tablet landscape - 1024px and below */
+@media (max-width: 1024px) {
+  .about-section {
+    min-height: 500px;
+  }
+
+  .about-section::after {
+    width: 65%;
+    top: 70px;
+    bottom: 30px;
+  }
+
+  .about-image-wrapper {
+    left: 10px;
+  }
+
+  .about-image {
+    width: 260px;
+    margin-bottom: 70px;
+  }
+
+  .about-content {
+    margin-left: 32%;
+    margin-right: 14%;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .about-content p {
+    margin-bottom: px;
+    margin-left: 50px;
+  }
+
+  .about-signature {
+    font-size: 17px;
+    margin-top: 18px;
+    margin-left: 180px;
+  }
+
+  .about-tooth {
+    width: 170px;
+    margin-bottom: 80px;
+    
+  }
+}
+
+/* Tablet portrait - 768px and below */
+@media (max-width: 768px) {
+  .about-section {
+    min-height: auto;
+    margin-top: 20px;
+    padding: 40px 5%;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-section::after {
+    display: block;
+    top: auto;
+    bottom: 55px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 60%;
+    border-radius: 16px;
+  }
+
+  .about-image-wrapper {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    margin-bottom: 24px;
+    z-index: 3;
+  }
+
+  .about-image {
+    width: 200px;
+    margin-bottom: px;
+  }
+
+  .about-content {
+    margin: 0;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.7;
+    z-index: 3;
+  }
+
+  .about-content p {
+    margin-bottom: 12px;
+  }
+
+  .about-signature {
+    font-size: 18px;
+    margin-top: 20px;
+    margin-left: 45px;
+    text-align: left;
+    align-self: flex-start;
+    z-index: 3;
+  }
+
+  .about-tooth-wrapper {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    margin-top: 24px;
+    z-index: 3;
+  }
+
+  .about-tooth {
+    width: 160px;
+    margin: 0 auto;
+  }
+}
+
+/* Mobile - 480px and below */
+@media (max-width: 480px) {
+  .about-section {
+    margin-top: 15px;
+    padding: 30px 5%;
+    border-radius: 12px;
+  }
+
+  .about-section::after {
+    height: 65%;
+    border-radius: 12px;
+  }
+
+  .about-image {
+    width: 150px;
+  }
+
+  .about-content {
+    font-size: 13px;
+    line-height: 1.6;
+    z-index: 3;
+  }
+
+  .about-content p {
+    margin-bottom: 10px;
+  }
+
+  .about-signature {
+    font-size: 16px;
+    margin-top: 16px;
+    margin-left: 0;
+    text-align: left;
+    align-self: flex-start;
+    z-index: 3;
+  }
+
+  .about-tooth {
+    width: 120px;
+  }
+}

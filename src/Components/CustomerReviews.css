@@ -1,0 +1,127 @@
+.reviews-section {
+  min-height: 550px;
+  margin-top: 25px;
+  padding: 70px 5%;
+
+  background: linear-gradient(
+    180deg,
+    #F8FCFF 0%,
+    #EEF7FF 45%,
+    #DCEFFF 100%
+  );
+
+  border-radius: 20px;
+}
+
+.reviews-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.reviews-title {
+  text-align: center;
+
+  font-family: "Playfair Display", serif;
+  font-size: clamp(40px, 4vw, 64px);
+  font-weight: 700;
+
+  color: #184B73;
+}
+
+.reviews-grid {
+  margin-top: 60px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.review-card {
+  padding: 35px 28px;
+
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.18);
+
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  box-shadow:
+    0 10px 35px rgba(24, 75, 115, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+
+  transition: all 0.35s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-10px);
+
+  background: rgba(255, 255, 255, 0.25);
+
+  box-shadow:
+    0 20px 45px rgba(24, 75, 115, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.review-stars {
+  color: #73C7E7;
+
+  font-size: 22px;
+  letter-spacing: 2px;
+
+  margin-bottom: 18px;
+}
+
+.review-card p {
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.8;
+
+  color: #4F6780;
+}
+
+.review-card h3 {
+  margin-top: 22px;
+
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  font-weight: 700;
+
+  color: #184B73;
+}
+
+@media (max-width: 1024px) {
+  .reviews-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .reviews-section {
+    padding: 55px 5%;
+    border-radius: 16px;
+  }
+
+  .reviews-grid {
+    margin-top: 40px;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .reviews-section {
+    padding: 40px 5%;
+    border-radius: 12px;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-title {
+    font-size: 34px;
+  }
+}
