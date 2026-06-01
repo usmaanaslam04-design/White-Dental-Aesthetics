@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 
-import Footer from "@/components/Footer";
+import Footer from "@/Components/Footer";
 import styles from "./contact.module.css";
 
 const GOOGLE_MAPS_URL =
