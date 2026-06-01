@@ -288,7 +288,7 @@
   }
 
   .hero-floating-logo {
-    left: 18%;
+    left: 8%;
     top: 5%;
   }
 
@@ -314,7 +314,7 @@
   }
 
   .hero-icon-image {
-    width: 120px;
+    width: 160px;
     margin-left: 0;
   }
 
@@ -337,6 +337,6 @@
 
   .hero-right-image {
     width: clamp(70px, 18vw, 120px);
-      margin-bottom: -15px;
+      margin-bottom: -5px;
   }
 }
